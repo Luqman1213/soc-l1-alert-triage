@@ -1,0 +1,9 @@
+[project]
+name = "soc-l1-triage"
+version = "1.0.0"
+description = "SOC L1 alert triage: log parsing, detection rules with MITRE ATT&CK, prioritisation, ticketing"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

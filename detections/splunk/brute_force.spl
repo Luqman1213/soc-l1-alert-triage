@@ -1,0 +1,8 @@
+`comment("Brute force followed by successful logon (T1110.001)")`
+index=wineventlog sourcetype=WinEventLog:Security (EventCode=4625 OR EventCode=4624)
+| eval outcome=if(EventCode=4625,"fail","success")
+| bin _time span=10m
+| stats count(eval(outcome="fail")) as failed count(eval(outcome="success")) as success
+        min(_time) as first_seen by _time src_ip user dest
+| where failed>=5
+| eval severity=if(success>0,"high","medium")

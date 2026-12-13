@@ -1,0 +1,19 @@
+{
+  "brute_force": {"threshold": 5, "window_min": 10},
+  "password_spray": {"distinct_users": 5, "window_min": 30},
+  "lateral_movement": {"distinct_hosts": 3, "window_min": 30},
+  "office_hours": {"start": 7, "end": 19},
+  "privileged_groups": ["Administrators", "Domain Admins", "Enterprise Admins"],
+  "admin_accounts": ["administrator", "adm-mmeier", "root"],
+  "assets": {
+    "critical": ["dc01", "fs01"],
+    "high": ["srv-web01"]
+  },
+  "allowlist": {
+    "entries": [
+      {"rule": "password_spray", "src_ip": "10.0.5.20", "reason": "Authorised vulnerability scanner (Nessus), change CHG-1042"},
+      {"rule": "lateral_movement", "src_ip": "10.0.1.5", "user": "svc-backup", "reason": "Backup service account, expected nightly logons"}
+    ]
+  },
+  "disabled_rules": []
+}

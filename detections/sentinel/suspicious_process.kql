@@ -1,0 +1,10 @@
+// Suspicious command lines and Office spawning shells (T1059.001, T1105, T1003.001, T1566.001)
+DeviceProcessEvents
+| where Timestamp > ago(1d)
+| where ProcessCommandLine matches regex @"(?i)powershell.*\s-(e|enc|encodedcommand)\s"
+     or ProcessCommandLine has_all ("certutil", "-urlcache", "-f")
+     or (ProcessCommandLine has "lsass" and (ProcessCommandLine has "procdump" or ProcessCommandLine has "minidump"))
+     or (ProcessCommandLine has "vssadmin" and ProcessCommandLine has "delete" and ProcessCommandLine has "shadows")
+     or (InitiatingProcessFileName in~ ("winword.exe","excel.exe","outlook.exe","powerpnt.exe")
+         and FileName in~ ("cmd.exe","powershell.exe","wscript.exe","cscript.exe","mshta.exe"))
+| project Timestamp, DeviceName, AccountName, InitiatingProcessFileName, FileName, ProcessCommandLine

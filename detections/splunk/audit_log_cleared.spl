@@ -1,0 +1,2 @@
+`comment("Security audit log cleared (T1070.001)")`
+index=wineventlog EventCode=1102 | table _time host user

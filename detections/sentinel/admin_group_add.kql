@@ -1,0 +1,5 @@
+// Account added to privileged group (T1098)
+SecurityEvent
+| where EventID in (4728, 4732, 4756)
+| where TargetUserName in~ ("Administrators", "Domain Admins", "Enterprise Admins")
+| project TimeGenerated, Computer, Group = TargetUserName, Member = MemberName, AddedBy = SubjectUserName

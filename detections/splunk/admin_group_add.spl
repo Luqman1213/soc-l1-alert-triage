@@ -1,0 +1,4 @@
+`comment("Account added to privileged group (T1098)")`
+index=wineventlog (EventCode=4728 OR EventCode=4732 OR EventCode=4756)
+  (Group_Name="Administrators" OR Group_Name="Domain Admins" OR Group_Name="Enterprise Admins")
+| table _time host Group_Name member src_user

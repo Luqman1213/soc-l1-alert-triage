@@ -1,0 +1,74 @@
+{"TimeCreated": "2026-12-10T02:00:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "svc-backup", "LogonType": "3", "IpAddress": "10.0.1.5"}}
+{"TimeCreated": "2026-12-10T02:05:00Z", "Channel": "Security", "EventID": 4624, "Computer": "DC01", "EventData": {"TargetUserName": "svc-backup", "LogonType": "3", "IpAddress": "10.0.1.5"}}
+{"TimeCreated": "2026-12-10T02:10:00Z", "Channel": "Security", "EventID": 4624, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "svc-backup", "LogonType": "3", "IpAddress": "10.0.1.5"}}
+{"TimeCreated": "2026-12-10T06:00:00Z", "Channel": "Security", "EventID": 4625, "Computer": "DC01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.5.20", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T06:00:10Z", "Channel": "Security", "EventID": 4625, "Computer": "DC01", "EventData": {"TargetUserName": "a.huber", "LogonType": "3", "IpAddress": "10.0.5.20", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T06:00:20Z", "Channel": "Security", "EventID": 4625, "Computer": "DC01", "EventData": {"TargetUserName": "s.brunner", "LogonType": "3", "IpAddress": "10.0.5.20", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T06:00:30Z", "Channel": "Security", "EventID": 4625, "Computer": "DC01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.5.20", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T06:00:40Z", "Channel": "Security", "EventID": 4625, "Computer": "DC01", "EventData": {"TargetUserName": "l.fischer", "LogonType": "3", "IpAddress": "10.0.5.20", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T06:00:50Z", "Channel": "Security", "EventID": 4625, "Computer": "DC01", "EventData": {"TargetUserName": "n.schmid", "LogonType": "3", "IpAddress": "10.0.5.20", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T07:31:00Z", "Channel": "Security", "EventID": 4624, "Computer": "WS-031", "EventData": {"TargetUserName": "l.fischer", "LogonType": "2", "IpAddress": "-"}}
+{"TimeCreated": "2026-12-10T07:32:00Z", "Channel": "Security", "EventID": 4624, "Computer": "WS-017", "EventData": {"TargetUserName": "s.brunner", "LogonType": "2", "IpAddress": "-"}}
+{"TimeCreated": "2026-12-10T07:32:40Z", "Channel": "Security", "EventID": 4625, "Computer": "WS-023", "EventData": {"TargetUserName": "m.weber", "LogonType": "2", "IpAddress": "-", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T07:33:00Z", "Channel": "Security", "EventID": 4624, "Computer": "WS-023", "EventData": {"TargetUserName": "m.weber", "LogonType": "2", "IpAddress": "-"}}
+{"TimeCreated": "2026-12-10T07:35:40Z", "Channel": "Security", "EventID": 4625, "Computer": "WS-011", "EventData": {"TargetUserName": "n.schmid", "LogonType": "2", "IpAddress": "-", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T07:36:00Z", "Channel": "Security", "EventID": 4624, "Computer": "WS-011", "EventData": {"TargetUserName": "n.schmid", "LogonType": "2", "IpAddress": "-"}}
+{"TimeCreated": "2026-12-10T07:40:00Z", "Channel": "Security", "EventID": 4624, "Computer": "WS-011", "EventData": {"TargetUserName": "j.keller", "LogonType": "2", "IpAddress": "-"}}
+{"TimeCreated": "2026-12-10T07:42:00Z", "Channel": "Security", "EventID": 4624, "Computer": "WS-012", "EventData": {"TargetUserName": "a.huber", "LogonType": "2", "IpAddress": "-"}}
+{"TimeCreated": "2026-12-10T07:42:40Z", "Channel": "Security", "EventID": 4625, "Computer": "WS-012", "EventData": {"TargetUserName": "r.meier", "LogonType": "2", "IpAddress": "-", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T07:43:00Z", "Channel": "Security", "EventID": 4624, "Computer": "WS-012", "EventData": {"TargetUserName": "r.meier", "LogonType": "2", "IpAddress": "-"}}
+{"TimeCreated": "2026-12-10T08:03:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.36"}}
+{"TimeCreated": "2026-12-10T08:03:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "l.fischer", "LogonType": "3", "IpAddress": "10.0.2.28"}}
+{"TimeCreated": "2026-12-10T08:05:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "a.huber", "LogonType": "3", "IpAddress": "10.0.2.27"}}
+{"TimeCreated": "2026-12-10T08:07:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "l.fischer", "LogonType": "3", "IpAddress": "10.0.2.40"}}
+{"TimeCreated": "2026-12-10T08:40:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "a.huber", "LogonType": "3", "IpAddress": "10.0.2.30"}}
+{"TimeCreated": "2026-12-10T09:02:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "a.huber", "LogonType": "3", "IpAddress": "10.0.2.27"}}
+{"TimeCreated": "2026-12-10T09:08:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "r.meier", "LogonType": "3", "IpAddress": "10.0.2.19"}}
+{"TimeCreated": "2026-12-10T09:09:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.27"}}
+{"TimeCreated": "2026-12-10T09:25:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "l.fischer", "LogonType": "3", "IpAddress": "10.0.2.11"}}
+{"TimeCreated": "2026-12-10T09:36:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.19"}}
+{"TimeCreated": "2026-12-10T09:40:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.23"}}
+{"TimeCreated": "2026-12-10T09:44:00Z", "Channel": "Security", "EventID": 4624, "Computer": "DC01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.23"}}
+{"TimeCreated": "2026-12-10T09:48:00Z", "Channel": "Security", "EventID": 4624, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.23"}}
+{"TimeCreated": "2026-12-10T10:04:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "n.schmid", "LogonType": "3", "IpAddress": "10.0.2.28"}}
+{"TimeCreated": "2026-12-10T10:06:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "a.huber", "LogonType": "3", "IpAddress": "10.0.2.28"}}
+{"TimeCreated": "2026-12-10T10:06:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "s.brunner", "LogonType": "3", "IpAddress": "10.0.2.27"}}
+{"TimeCreated": "2026-12-10T10:40:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "l.fischer", "LogonType": "3", "IpAddress": "10.0.2.16"}}
+{"TimeCreated": "2026-12-10T10:52:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "l.fischer", "LogonType": "3", "IpAddress": "10.0.2.31"}}
+{"TimeCreated": "2026-12-10T11:23:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.19"}}
+{"TimeCreated": "2026-12-10T11:37:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.39"}}
+{"TimeCreated": "2026-12-10T11:39:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.16"}}
+{"TimeCreated": "2026-12-10T11:43:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.27"}}
+{"TimeCreated": "2026-12-10T11:49:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.20"}}
+{"TimeCreated": "2026-12-10T12:31:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "l.fischer", "LogonType": "3", "IpAddress": "10.0.2.38"}}
+{"TimeCreated": "2026-12-10T12:36:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.19"}}
+{"TimeCreated": "2026-12-10T12:46:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "s.brunner", "LogonType": "3", "IpAddress": "10.0.2.24"}}
+{"TimeCreated": "2026-12-10T12:49:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "n.schmid", "LogonType": "3", "IpAddress": "10.0.2.17"}}
+{"TimeCreated": "2026-12-10T12:50:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "a.huber", "LogonType": "3", "IpAddress": "10.0.2.15"}}
+{"TimeCreated": "2026-12-10T13:02:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.40"}}
+{"TimeCreated": "2026-12-10T13:32:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.23"}}
+{"TimeCreated": "2026-12-10T13:38:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "s.brunner", "LogonType": "3", "IpAddress": "10.0.2.12"}}
+{"TimeCreated": "2026-12-10T13:48:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "a.huber", "LogonType": "3", "IpAddress": "10.0.2.20"}}
+{"TimeCreated": "2026-12-10T13:59:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "a.huber", "LogonType": "3", "IpAddress": "10.0.2.25"}}
+{"TimeCreated": "2026-12-10T14:04:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "n.schmid", "LogonType": "3", "IpAddress": "10.0.2.34"}}
+{"TimeCreated": "2026-12-10T14:20:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "r.meier", "LogonType": "3", "IpAddress": "10.0.2.20"}}
+{"TimeCreated": "2026-12-10T14:22:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "n.schmid", "LogonType": "3", "IpAddress": "10.0.2.29"}}
+{"TimeCreated": "2026-12-10T14:36:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "l.fischer", "LogonType": "3", "IpAddress": "10.0.2.35"}}
+{"TimeCreated": "2026-12-10T14:37:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.35"}}
+{"TimeCreated": "2026-12-10T15:04:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "m.weber", "LogonType": "3", "IpAddress": "10.0.2.36"}}
+{"TimeCreated": "2026-12-10T15:17:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.25"}}
+{"TimeCreated": "2026-12-10T15:41:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "s.brunner", "LogonType": "3", "IpAddress": "10.0.2.28"}}
+{"TimeCreated": "2026-12-10T15:42:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "n.schmid", "LogonType": "3", "IpAddress": "10.0.2.12"}}
+{"TimeCreated": "2026-12-10T15:46:00Z", "Channel": "Security", "EventID": 4624, "Computer": "FS01", "EventData": {"TargetUserName": "j.keller", "LogonType": "3", "IpAddress": "10.0.2.32"}}
+{"TimeCreated": "2026-12-10T22:31:00Z", "Channel": "Security", "EventID": 4625, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T22:31:15Z", "Channel": "Security", "EventID": 4625, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T22:31:30Z", "Channel": "Security", "EventID": 4625, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T22:31:45Z", "Channel": "Security", "EventID": 4625, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T22:32:00Z", "Channel": "Security", "EventID": 4625, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T22:32:15Z", "Channel": "Security", "EventID": 4625, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T22:32:30Z", "Channel": "Security", "EventID": 4625, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T22:32:45Z", "Channel": "Security", "EventID": 4625, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7", "Status": "0xC000006A"}}
+{"TimeCreated": "2026-12-10T22:34:10Z", "Channel": "Security", "EventID": 4624, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "administrator", "LogonType": "10", "IpAddress": "185.220.101.7"}}
+{"TimeCreated": "2026-12-10T22:38:00Z", "Channel": "Security", "EventID": 4720, "Computer": "SRV-WEB01", "EventData": {"TargetUserName": "helpdesk2", "SubjectUserName": "administrator"}}
+{"TimeCreated": "2026-12-10T22:38:30Z", "Channel": "Security", "EventID": 4732, "Computer": "SRV-WEB01", "EventData": {"MemberName": "helpdesk2", "GroupName": "Administrators", "SubjectUserName": "administrator"}}
+{"TimeCreated": "2026-12-10T22:45:00Z", "Channel": "Security", "EventID": 1102, "Computer": "SRV-WEB01", "EventData": {"SubjectUserName": "administrator"}}

@@ -1,0 +1,5 @@
+// Network logons from one source to many hosts (T1021)
+SecurityEvent
+| where EventID == 4624 and LogonType in (3, 10) and TargetUserName !in~ ("svc-backup") // allowlist
+| summarize Hosts = dcount(Computer), HostList = make_set(Computer) by IpAddress, TargetUserName, bin(TimeGenerated, 30m)
+| where Hosts >= 3

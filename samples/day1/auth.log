@@ -1,0 +1,17 @@
+2026-12-10T03:10:00 srv-linux01 sshd[7320]: Failed password for root from 45.155.205.233 port 40000 ssh2
+2026-12-10T03:10:09 srv-linux01 sshd[6685]: Failed password for root from 45.155.205.233 port 40001 ssh2
+2026-12-10T03:10:18 srv-linux01 sshd[1369]: Failed password for root from 45.155.205.233 port 40002 ssh2
+2026-12-10T03:10:27 srv-linux01 sshd[8564]: Failed password for root from 45.155.205.233 port 40003 ssh2
+2026-12-10T03:10:36 srv-linux01 sshd[6823]: Failed password for root from 45.155.205.233 port 40004 ssh2
+2026-12-10T03:10:45 srv-linux01 sshd[3753]: Failed password for root from 45.155.205.233 port 40005 ssh2
+2026-12-10T03:10:54 srv-linux01 sshd[2918]: Failed password for root from 45.155.205.233 port 40006 ssh2
+2026-12-10T04:02:00 srv-linux01 sshd[9088]: Failed password for invalid user admin from 103.149.28.9 port 50000 ssh2
+2026-12-10T04:02:30 srv-linux01 sshd[1965]: Failed password for invalid user oracle from 103.149.28.9 port 50001 ssh2
+2026-12-10T04:03:00 srv-linux01 sshd[4575]: Failed password for invalid user test from 103.149.28.9 port 50002 ssh2
+2026-12-10T04:03:30 srv-linux01 sshd[5709]: Failed password for invalid user ubuntu from 103.149.28.9 port 50003 ssh2
+2026-12-10T04:04:00 srv-linux01 sshd[3119]: Failed password for invalid user git from 103.149.28.9 port 50004 ssh2
+2026-12-10T04:04:30 srv-linux01 sshd[5056]: Failed password for invalid user postgres from 103.149.28.9 port 50005 ssh2
+2026-12-10T09:05:00 srv-linux01 sshd[8301]: Accepted publickey for deploy from 10.0.1.12 port 51022 ssh2
+2026-12-10T09:06:00 srv-linux01 sudo[5662]:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-10T23:55:00 srv-linux01 sshd[7519]: Accepted password for root from 10.0.1.12 port 50111 ssh2
+2026-12-10T23:56:00 srv-linux01 useradd[7405]: new user: name=support, UID=1005, GID=1005, home=/home/support, shell=/bin/bash

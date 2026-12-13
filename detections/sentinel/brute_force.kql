@@ -1,0 +1,15 @@
+// Brute force followed by successful logon (T1110.001) – Microsoft Sentinel
+let window = 10m; let threshold = 5;
+let fails = SecurityEvent
+  | where TimeGenerated > ago(1d) and EventID == 4625
+  | summarize Failed = count(), FirstFail = min(TimeGenerated), LastFail = max(TimeGenerated)
+      by IpAddress, TargetUserName, Computer, bin(TimeGenerated, window)
+  | where Failed >= threshold;
+fails
+| join kind=leftouter (
+    SecurityEvent | where EventID == 4624
+    | project SuccessTime = TimeGenerated, IpAddress, TargetUserName, Computer, LogonType
+  ) on IpAddress, TargetUserName, Computer
+| where isempty(SuccessTime) or SuccessTime between (LastFail .. LastFail + 30m)
+| extend Severity = iff(isnotempty(SuccessTime), "High", "Medium")
+| project FirstFail, Computer, TargetUserName, IpAddress, Failed, SuccessTime, LogonType, Severity

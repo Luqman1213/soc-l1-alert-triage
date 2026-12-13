@@ -1,0 +1,5 @@
+`comment("Suspicious process execution (Sysmon EventCode 1)")`
+index=sysmon EventCode=1
+| regex CommandLine="(?i)(powershell.*\s-(e|enc|encodedcommand)\s|certutil.*-urlcache.*-f|vssadmin.*delete\s+shadows|(procdump|minidump).*lsass)"
+  OR (ParentImage="*\\WINWORD.EXE" OR ParentImage="*\\EXCEL.EXE" OR ParentImage="*\\OUTLOOK.EXE")
+| table _time host User ParentImage Image CommandLine

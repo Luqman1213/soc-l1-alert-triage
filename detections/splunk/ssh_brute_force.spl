@@ -1,0 +1,6 @@
+`comment("SSH brute force on Linux (T1110.001)")`
+index=linux sourcetype=linux_secure "Failed password"
+| rex "Failed password for (invalid user )?(?<user>\S+) from (?<src_ip>\d+\.\d+\.\d+\.\d+)"
+| bin _time span=10m
+| stats count as failed dc(user) as accounts by _time src_ip host
+| where failed>=5
